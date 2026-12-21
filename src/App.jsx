@@ -1,5 +1,6 @@
 import './App.css';
 import { useState } from 'react';
+import CustomButton from './CustomButton';
 
 const App = () => {
 	const [heading, setHeading] = useState('Magnificent Monkeys');
